@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pos-app",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-05",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "humanika2026",
+      "database_id": "7e773cad-3594-4f8d-91e7-481e0d1be533"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "R2_ARTICLES",
+      "bucket_name": "articles-media"
+    }
+  ],
+  "vars": {
+    "FIREBASE_PROJECT_ID": "humanika-2a48e",
+    "APP_ORIGIN": "http://localhost:3000"
+  }
+}

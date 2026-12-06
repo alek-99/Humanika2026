@@ -1,0 +1,13 @@
+var R=require("../../../../../chunks/[turbopack]_runtime.js")("server/app/api/admin/artikel/upload/route.js")
+R.c("server/chunks/node_modules_next_headers_0u2t4_hfywr3g.js")
+R.c("server/chunks/[root-of-the-server]__0up9m8akykol3._.js")
+R.c("server/chunks/node_modules_jose_dist_webapi_0lisbglna4-s_._.js")
+R.c("server/chunks/lib_auth_artikel-guard_ts_0-dgsgxgg2vfl._.js")
+R.c("server/chunks/node_modules_next_dist_14ipe6qat6i-m._.js")
+R.c("server/chunks/node_modules_next_0nsc7yfhpt8kn._.js")
+R.c("server/chunks/[root-of-the-server]__15xy03d6l9y-q._.js")
+R.c("server/chunks/_0vrxcuw4f_sao._.js")
+R.c("server/chunks/_07bzd12vqbpj5._.js")
+R.c("server/chunks/1oeh_server_app_api_admin_artikel_upload_route_actions_mjs_0bhdc2iz-1f8f._.js")
+R.m(4618)
+module.exports=R.m(4618).exports

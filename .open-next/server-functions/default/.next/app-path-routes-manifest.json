@@ -1,0 +1,16 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/artikel/[id]/edit/page": "/admin/artikel/[id]/edit",
+  "/admin/artikel/page": "/admin/artikel",
+  "/admin/artikel/tambah/page": "/admin/artikel/tambah",
+  "/admin/page": "/admin",
+  "/api/admin/artikel/[id]/route": "/api/admin/artikel/[id]",
+  "/api/admin/artikel/route": "/api/admin/artikel",
+  "/api/admin/artikel/upload/route": "/api/admin/artikel/upload",
+  "/api/auth/logout/route": "/api/auth/logout",
+  "/api/auth/session/route": "/api/auth/session",
+  "/favicon.ico/route": "/favicon.ico",
+  "/login/page": "/login",
+  "/page": "/"
+}

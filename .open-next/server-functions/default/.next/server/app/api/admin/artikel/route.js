@@ -1,0 +1,13 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/admin/artikel/route.js")
+R.c("server/chunks/[root-of-the-server]__20yr527xcgffy._.js")
+R.c("server/chunks/lib_firebase_firestore_ts_090xfg_-g9nwx._.js")
+R.c("server/chunks/lib_auth_artikel-guard_ts_0-dgsgxgg2vfl._.js")
+R.c("server/chunks/_20f3gx8ilhgdi._.js")
+R.c("server/chunks/node_modules_next_dist_14ipe6qat6i-m._.js")
+R.c("server/chunks/node_modules_next_0nsc7yfhpt8kn._.js")
+R.c("server/chunks/node_modules_jose_dist_webapi_0lisbglna4-s_._.js")
+R.c("server/chunks/[root-of-the-server]__15xy03d6l9y-q._.js")
+R.c("server/chunks/_0vrxcuw4f_sao._.js")
+R.c("server/chunks/_next-internal_server_app_api_admin_artikel_route_actions_mjs_0vy2m-4iri5yj._.js")
+R.m(7643)
+module.exports=R.m(7643).exports
